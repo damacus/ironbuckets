@@ -19,6 +19,21 @@
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "description": "Require passing checks and an aged upstream release before squash-merging",
+      "matchPackageNames": [
+        "*"
+      ],
+      "automergeType": "pr",
+      "automergeStrategy": "squash",
+      "platformAutomerge": false,
+      "ignoreTests": false,
+      "internalChecksAsSuccess": false,
+      "internalChecksFilter": "none",
+      "prCreation": "immediate",
+      "minimumReleaseAge": "48 hours",
+      "minimumReleaseAgeBehaviour": "timestamp-required"
     }
   ]
 }
